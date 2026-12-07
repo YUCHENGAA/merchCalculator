@@ -102,15 +102,6 @@ export const products = [
     quantity: 0,
   },
   {
-    id: "salon2_QAcrylicStand",
-    name: "Q版立牌",
-    image: qAcrylicStandImage,
-    price: 11.22,
-    KRPrice: 15000,
-    // TWPrice: 400,
-    quantity: 0,
-  },
-  {
     id: "salon2_Keyring",
     name: "抱枕鑰匙圈",
     image: keyringImage,
